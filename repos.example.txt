@@ -1,0 +1,8 @@
+# Target repositories for scripts/auto_harvest.py
+# Copy this file to .basic-memory/repos.txt and list one repo path per line.
+# Blank lines and lines starting with # are ignored.
+#
+# Examples:
+# ~/projects/sample-app
+# /opt/repos/billing-service
+# D:\projects\sample-app

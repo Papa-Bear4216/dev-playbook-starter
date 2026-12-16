@@ -1,0 +1,13 @@
+candidates.md
+caveat_candidates.md
+.env
+.env.*
+*.key
+*.pem
+*.keystore
+*.p12
+*.db
+*.sqlite*
+__pycache__/
+.basic-memory/*
+!.basic-memory/.bmignore
